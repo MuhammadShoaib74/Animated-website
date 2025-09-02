@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #eaeaea;
+
+}
+header{
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    background-color: transparent;
+}
+.logo{
+    font-size: 25px;
+    color: #222;
+    font-weight: 600;
+    text-decoration: none;
+}
+.nav-bar a{
+    font-size: 18px;
+    font-weight: 500;
+    color: #222;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: .3s;
+}
+.nav-bar a:hover,
+.nav-bar a.active {
+color: blue;
+}
+.social-media {
+    display: flex;
+    justify-content: space-between;
+    height:40px ;
+    width: 150px;
+    
+
+}
+.social-media a{
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    
+    transform: rotate(45deg);
+    transition: .3s;
+    z-index: 10;
+}
+.social-media a:hover {
+    border: 2px solid #eaeaea;
+}
+.social-media i{
+    font-size: 24px;
+    color: #eaeaea;
+    transform: rotate(-45deg);
+}
+.home{
+    position: relative;
+     width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8% 0;
+    overflow: hidden;
+    
+
+}
+.home-content{
+    max-width: 630px;
+}
+.home-content h1{
+    font-size: 50px;
+    line-height: 1.2;
+}
+.home-content h3{
+    font-size: 40px;
+    color: blue;
+}
+.home-content p{
+    font-size: 16px;
+    margin: 15px 0 30px;
+    
+}
+.btn{
+    display: inline-block;
+    padding: 10px 28px;
+    background-color: blue;
+    color: #eaeaea;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border: 2px solid blue;
+    border-radius: 6px;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(0 0 0 .1);
+    font-weight: 500;
+    transition: .5s;
+}
+.btn:hover{
+    background-color:transparent;
+    color: blue;
+}
+.home-img{
+    position: relative;
+    width: 350px;
+    height: 350px;
+    border: 20px solid blue;
+    right: -7%;
+    transform: rotate(45deg);
+    background-color: #eaeaea;
+    box-shadow: -15px 15px 15px rgba(0, 0, 0, .2);
+}
+.image-car {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    
+    
+}
+ img{
+    position: absolute;
+    top: 90px;
+    left: -210px;
+    max-width: 600px;
+    transform: rotate(-45deg);
+    
+}
+.home2{
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    top: -30%;
+    right: -30%;
+    background-color: blue;
+    transform: rotate(45deg);
+    z-index: -1;
+}
+
+
